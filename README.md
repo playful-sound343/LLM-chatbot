@@ -84,6 +84,7 @@ http://localhost:11434/api/generate
 
 ---
 
+
 ## Running the Chatbot
 
 Run the chatbot from the project directory:
