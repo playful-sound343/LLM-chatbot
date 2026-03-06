@@ -60,33 +60,6 @@ Generated Response
 ↓
 Text-to-Speech Output
 
-
----
-
-## Project Structure
-seniorcare-ally-chatbot/
-│
-├── README.md
-├── requirements.txt
-│
-└── src/
-└── chatbot.py
-## Requirements
-
-Required Python libraries:
-
-
-gtts
-playsound
-requests
-
-
-Install dependencies:
-
-
-pip install -r requirements.txt
-
-
 ---
 
 ## Installing Ollama
@@ -168,8 +141,5 @@ Possible future extensions include:
 
 ---
 
-## Author
 
-AI / Machine Learning student working on deep learning systems, LLM applications, and applied AI tools.
-## System Architecture
 
