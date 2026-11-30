@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seniorcare-ally"
+version = "1.0.0"
+description = "Grounded, multilingual retrieval-augmented assistant for older adults and caregivers, running on local models."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "pydantic>=2.8",
+    "pydantic-settings>=2.4",
+    "numpy>=2.0",
+    "prometheus-client>=0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.6", "mypy>=1.11", "beautifulsoup4>=4.12"]
+tts = ["gTTS>=2.5.1", "playsound3>=3.0"]
+
+[project.scripts]
+seniorcare = "seniorcare.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+seniorcare = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC", "S", "SIM", "RUF"]
+# Multilingual strings legitimately contain look-alike Unicode characters.
+# SIM905 would turn the readable stopword string into a very long list literal.
+ignore = ["RUF001", "RUF002", "RUF003", "SIM905"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S107"]
+# Translated messages, regular expressions, prompts and labelled data read better unwrapped.
+"src/seniorcare/i18n.py" = ["E501"]
+"src/seniorcare/safety.py" = ["E501"]
+"src/seniorcare/prompts.py" = ["E501"]
+"scripts/make_eval_set.py" = ["E501"]
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+python_version = "3.11"
+strict = true
+packages = ["seniorcare"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["gtts", "playsound3"]
+ignore_missing_imports = true
