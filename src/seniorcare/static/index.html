@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeniorCare Ally</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>SeniorCare Ally</h1>
+    <p class="notice">
+      An AI assistant, not a doctor. It can make mistakes: check the sources before acting.
+      In an emergency call <strong>112</strong>.
+    </p>
+    <div class="controls">
+      <label>Language <select id="language"></select></label>
+      <label>API key <input id="key" type="password" autocomplete="off" placeholder="only if required"></label>
+      <button id="reset" type="button">New conversation</button>
+    </div>
+  </header>
+  <main id="log" role="log" aria-live="polite" aria-label="Conversation"></main>
+  <form id="form">
+    <label class="hidden" for="message">Your question</label>
+    <textarea id="message" rows="2" maxlength="1000" required placeholder="Ask about sleep, falls, medicines..."></textarea>
+    <button id="send" type="submit">Send</button>
+  </form>
+</body>
+</html>

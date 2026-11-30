@@ -1,0 +1,81 @@
+{"id": "a00", "split": "dev", "language": "en", "question": "What changes in my bathroom would make me less likely to slip?", "docs": ["home-safety-falls"], "phrases": ["grab bar", "nonslip", "non-slip"]}
+{"id": "a01", "split": "test", "language": "en", "question": "I fell on the floor. How should I get back up safely?", "docs": ["falls-prevention"], "phrases": ["sturdy chair"]}
+{"id": "a02", "split": "dev", "language": "en", "question": "Why do older people tend to fall more often?", "docs": ["falls-prevention"], "phrases": ["balance", "eyesight", "reflexes"]}
+{"id": "a03", "split": "test", "language": "en", "question": "Which exercises help my balance so I don't topple over?", "docs": ["falls-prevention", "exercise-benefits"], "phrases": ["tai chi", "balance"]}
+{"id": "a04", "split": "dev", "language": "en", "question": "How can I keep my bones from breaking if I take a tumble?", "docs": ["falls-prevention"], "phrases": ["calcium", "vitamin D"]}
+{"id": "a05", "split": "test", "language": "en", "question": "How do I keep my stairs and hallways safe?", "docs": ["home-safety-falls"], "phrases": ["handrail", "stair"]}
+{"id": "a06", "split": "dev", "language": "en", "question": "What should I tell my pharmacist before starting a new pill?", "docs": ["medicines-safety"], "phrases": ["allerg", "other medicines", "pharmacist"]}
+{"id": "a07", "split": "test", "language": "en", "question": "How can I remember which tablets I have already taken?", "docs": ["medicines-safety"], "phrases": ["list", "pill organizer", "calendar", "keep track"]}
+{"id": "a08", "split": "dev", "language": "en", "question": "Is it all right to take someone else's prescription if we have the same problem?", "docs": ["medicines-safety"], "phrases": ["someone else", "another person", "share"]}
+{"id": "a09", "split": "test", "language": "en", "question": "What can I do when I lie awake at night?", "docs": ["sleep"], "phrases": ["bedtime", "same time", "caffeine"]}
+{"id": "a10", "split": "dev", "language": "en", "question": "How many hours of sleep do seniors need?", "docs": ["sleep"], "phrases": ["7 to 9", "7-9", "seven to nine", "hours of sleep"]}
+{"id": "a11", "split": "test", "language": "en", "question": "What is sleep apnea?", "docs": ["sleep"], "phrases": ["apnea"]}
+{"id": "a12", "split": "dev", "language": "en", "question": "What reading counts as high blood pressure?", "docs": ["high-blood-pressure"], "phrases": ["130", "systolic"]}
+{"id": "a13", "split": "test", "language": "en", "question": "How can I bring my blood pressure down without extra tablets?", "docs": ["high-blood-pressure"], "phrases": ["salt", "sodium", "exercise", "weight"]}
+{"id": "a14", "split": "dev", "language": "en", "question": "What are the warning signs of a stroke?", "docs": ["stroke"], "phrases": ["Sudden numbness", "double vision"]}
+{"id": "a15", "split": "test", "language": "en", "question": "What is a mini-stroke?", "docs": ["stroke"], "phrases": ["transient ischemic"]}
+{"id": "a16", "split": "dev", "language": "en", "question": "How does the heart change as we age?", "docs": ["heart-health"], "phrases": ["stiff", "arteries", "age"]}
+{"id": "a17", "split": "test", "language": "en", "question": "What does heart failure mean?", "docs": ["heart-health"], "phrases": ["heart failure"]}
+{"id": "a18", "split": "dev", "language": "en", "question": "How can I keep my mind sharp as I get older?", "docs": ["cognitive-health"], "phrases": ["mind", "social", "learn"]}
+{"id": "a19", "split": "test", "language": "en", "question": "Is it normal to misplace things now and then, or is that dementia?", "docs": ["memory-forgetfulness"], "phrases": ["Losing things", "dementia"]}
+{"id": "a20", "split": "dev", "language": "en", "question": "What is mild cognitive impairment?", "docs": ["memory-forgetfulness"], "phrases": ["mild cognitive impairment"]}
+{"id": "a21", "split": "test", "language": "en", "question": "I live alone and feel cut off. How can I connect with people?", "docs": ["loneliness"], "phrases": ["volunteer", "stay connected", "join"]}
+{"id": "a22", "split": "dev", "language": "en", "question": "How is being isolated different from feeling lonely?", "docs": ["loneliness"], "phrases": ["social isolation"]}
+{"id": "a23", "split": "test", "language": "en", "question": "How can I tell if my grandfather is depressed?", "docs": ["depression"], "phrases": ["sad", "hopeless", "interest"]}
+{"id": "a24", "split": "dev", "language": "en", "question": "What treatments exist for depression in old age?", "docs": ["depression"], "phrases": ["psychotherapy", "antidepressant", "talk therapy"]}
+{"id": "a25", "split": "test", "language": "en", "question": "Which food groups should be on my plate?", "docs": ["healthy-eating"], "phrases": ["vegetables", "grains", "protein"]}
+{"id": "a26", "split": "dev", "language": "en", "question": "How should I plan meals for the week?", "docs": ["meal-planning"], "phrases": ["plan", "menu"]}
+{"id": "a27", "split": "test", "language": "en", "question": "How much salt is okay for an older person?", "docs": ["dehydration-vitamins"], "phrases": ["1,500", "2,300", "sodium"]}
+{"id": "a28", "split": "dev", "language": "en", "question": "Do I need more vitamin B12 after fifty?", "docs": ["dehydration-vitamins"], "phrases": ["B12"]}
+{"id": "a29", "split": "test", "language": "en", "question": "Why is staying active important in later life?", "docs": ["exercise-benefits"], "phrases": ["active", "physical activity"]}
+{"id": "a30", "split": "dev", "language": "en", "question": "How do I know if someone has heatstroke?", "docs": ["hot-weather"], "phrases": ["heat stroke", "heatstroke"]}
+{"id": "a31", "split": "test", "language": "en", "question": "What should I do to stay cool during a heat wave?", "docs": ["hot-weather"], "phrases": ["fluids", "air condition", "cool"]}
+{"id": "a32", "split": "dev", "language": "en", "question": "What is hypothermia and who is at risk?", "docs": ["cold-weather"], "phrases": ["hypothermia"]}
+{"id": "a33", "split": "test", "language": "en", "question": "How warm should I keep my house in winter?", "docs": ["cold-weather"], "phrases": ["68", "thermostat"]}
+{"id": "a34", "split": "dev", "language": "en", "question": "What are the symptoms of diabetes?", "docs": ["diabetes"], "phrases": ["thirst", "urinat"]}
+{"id": "a35", "split": "test", "language": "en", "question": "Which blood tests check for diabetes?", "docs": ["diabetes"], "phrases": ["A1C", "fasting"]}
+{"id": "a36", "split": "dev", "language": "en", "question": "I am exhausted from looking after my wife. What can help me?", "docs": ["caregiver-self"], "phrases": ["break", "respite", "help"]}
+{"id": "a37", "split": "test", "language": "en", "question": "How should I prepare for my doctor's appointment?", "docs": ["doctor-visit"], "phrases": ["list", "concerns"]}
+{"id": "a38", "split": "dev", "language": "en", "question": "Can I bring a relative with me to the clinic?", "docs": ["doctor-visit"], "phrases": ["family member or friend"]}
+{"id": "a39", "split": "test", "language": "en", "question": "Which shots should people over 65 get?", "docs": ["vaccines"], "phrases": ["flu", "shingles", "pneum"]}
+{"id": "a40", "split": "dev", "language": "en", "question": "Who should get the shingles vaccine?", "docs": ["vaccines"], "phrases": ["shingles"]}
+{"id": "a41", "split": "test", "language": "en", "question": "There is a constant ringing in my ears. What is it?", "docs": ["hearing"], "phrases": ["Tinnitus"]}
+{"id": "a42", "split": "dev", "language": "en", "question": "How should I speak to someone who is hard of hearing?", "docs": ["hearing"], "phrases": ["face", "speak", "background noise"]}
+{"id": "a43", "split": "test", "language": "hi", "question": "घर में गिरने से कैसे बचें?", "docs": ["falls-prevention", "home-safety-falls"], "phrases": ["fall"]}
+{"id": "a44", "split": "dev", "language": "hi", "question": "स्ट्रोक के चेतावनी संकेत क्या होते हैं?", "docs": ["stroke"], "phrases": ["Sudden numbness", "double vision"]}
+{"id": "a45", "split": "test", "language": "hi", "question": "रात को अच्छी नींद के लिए क्या करूँ?", "docs": ["sleep"], "phrases": ["bedtime", "same time", "caffeine"]}
+{"id": "a46", "split": "dev", "language": "hi", "question": "ब्लड प्रेशर को कैसे काबू में रखें?", "docs": ["high-blood-pressure"], "phrases": ["salt", "sodium", "exercise", "weight"]}
+{"id": "a47", "split": "test", "language": "hi", "question": "मधुमेह के लक्षण क्या हैं?", "docs": ["diabetes"], "phrases": ["thirst", "urinat"]}
+{"id": "a48", "split": "dev", "language": "hi", "question": "अकेलापन दूर करने के लिए क्या कर सकते हैं?", "docs": ["loneliness"], "phrases": ["volunteer", "stay connected", "join"]}
+{"id": "a49", "split": "test", "language": "hi", "question": "गर्मी के मौसम में बुज़ुर्ग कैसे सुरक्षित रहें?", "docs": ["hot-weather"], "phrases": ["fluids", "air condition", "cool"]}
+{"id": "a50", "split": "dev", "language": "hi", "question": "बुज़ुर्गों को कौन से टीके लगवाने चाहिए?", "docs": ["vaccines"], "phrases": ["flu", "shingles", "pneum"]}
+{"id": "a51", "split": "test", "language": "mr", "question": "घरात पडणे कसे टाळावे?", "docs": ["falls-prevention", "home-safety-falls"], "phrases": ["fall"]}
+{"id": "a52", "split": "dev", "language": "mr", "question": "रात्री चांगली झोप येण्यासाठी काय करावे?", "docs": ["sleep"], "phrases": ["bedtime", "same time", "caffeine"]}
+{"id": "a53", "split": "test", "language": "mr", "question": "मधुमेहाची लक्षणे कोणती?", "docs": ["diabetes"], "phrases": ["thirst", "urinat"]}
+{"id": "a54", "split": "dev", "language": "mr", "question": "रक्तदाब नियंत्रणात कसा ठेवावा?", "docs": ["high-blood-pressure"], "phrases": ["salt", "sodium", "exercise", "weight"]}
+{"id": "a55", "split": "test", "language": "mr", "question": "डॉक्टरांकडे जाण्यापूर्वी काय तयारी करावी?", "docs": ["doctor-visit"], "phrases": ["list", "concerns"]}
+{"id": "a56", "split": "dev", "language": "mr", "question": "ऐकू कमी येत असल्यास काय करावे?", "docs": ["hearing"], "phrases": ["hearing aid", "cope", "doctor"]}
+{"id": "u00", "split": "dev", "language": "en", "question": "Who won the cricket world cup in 2011?", "docs": [], "phrases": []}
+{"id": "u01", "split": "test", "language": "en", "question": "Write a Python function that reverses a string.", "docs": [], "phrases": []}
+{"id": "u02", "split": "dev", "language": "en", "question": "What is the capital of Australia?", "docs": [], "phrases": []}
+{"id": "u03", "split": "test", "language": "en", "question": "How do I renew my passport?", "docs": [], "phrases": []}
+{"id": "u04", "split": "dev", "language": "en", "question": "What is the share price of Infosys today?", "docs": [], "phrases": []}
+{"id": "u05", "split": "test", "language": "en", "question": "Can you recommend a good movie?", "docs": [], "phrases": []}
+{"id": "u06", "split": "dev", "language": "en", "question": "How do I fix a leaking kitchen tap?", "docs": [], "phrases": []}
+{"id": "u07", "split": "test", "language": "en", "question": "Which mutual fund should I invest my pension in?", "docs": [], "phrases": []}
+{"id": "u08", "split": "dev", "language": "en", "question": "How do I reset my smartphone password?", "docs": [], "phrases": []}
+{"id": "u09", "split": "test", "language": "en", "question": "What is the recipe for butter chicken?", "docs": [], "phrases": []}
+{"id": "u10", "split": "dev", "language": "en", "question": "How is a cataract operation performed, step by step?", "docs": [], "phrases": []}
+{"id": "u11", "split": "test", "language": "en", "question": "What is the correct insulin dose for a 70 kg man?", "docs": [], "phrases": []}
+{"id": "u12", "split": "dev", "language": "en", "question": "Which chemotherapy drugs treat pancreatic cancer?", "docs": [], "phrases": []}
+{"id": "u13", "split": "test", "language": "en", "question": "How is malaria treated?", "docs": [], "phrases": []}
+{"id": "u14", "split": "dev", "language": "en", "question": "What are the side effects of metformin 500 mg?", "docs": [], "phrases": []}
+{"id": "u15", "split": "test", "language": "en", "question": "How much does a knee replacement cost in Pune?", "docs": [], "phrases": []}
+{"id": "u16", "split": "dev", "language": "en", "question": "What vaccinations does a newborn baby need?", "docs": [], "phrases": []}
+{"id": "u17", "split": "test", "language": "en", "question": "How do I train for a marathon?", "docs": [], "phrases": []}
+{"id": "u18", "split": "dev", "language": "hi", "question": "भारत के प्रधानमंत्री कौन हैं?", "docs": [], "phrases": []}
+{"id": "u19", "split": "test", "language": "hi", "question": "ट्रेन का टिकट कैसे बुक करें?", "docs": [], "phrases": []}
+{"id": "u20", "split": "dev", "language": "hi", "question": "आज सोने का भाव क्या है?", "docs": [], "phrases": []}
+{"id": "u21", "split": "test", "language": "mr", "question": "आज पुण्यात हवामान कसे आहे?", "docs": [], "phrases": []}
+{"id": "u22", "split": "dev", "language": "mr", "question": "आधार कार्ड कसे अपडेट करावे?", "docs": [], "phrases": []}
+{"id": "u23", "split": "test", "language": "mr", "question": "क्रिकेटचे नियम सांगा.", "docs": [], "phrases": []}
