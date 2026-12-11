@@ -10,13 +10,13 @@ chat and embedding models run locally through [Ollama](https://ollama.com).
 
 ## What it does
 
-- **Grounded answers** from 22 National Institute on Aging articles, with numbered citations
+- Answers come from 22 National Institute on Aging articles, with numbered citations
   linked to the source pages.
-- **Refuses** when the best retrieved passage is not similar enough to the question.
-- **Emergency screening** before retrieval: keyword patterns, then a model classifier.
-- **Follow-up questions** are rewritten into standalone ones before searching.
-- **Web UI, HTTP API (with streaming) and command line.**
-- **Operations basics:** health and readiness checks, Prometheus metrics, structured request logs,
+- It refuses when the best retrieved passage is not similar enough to the question.
+- Messages are screened for emergencies before retrieval, by keyword patterns and then a model classifier.
+- Follow-up questions are rewritten into standalone ones before searching.
+- You can use it through a web UI, an HTTP API (with streaming) or the command line.
+- For operations there are health and readiness checks, Prometheus metrics, structured request logs,
   API key, rate limit, request size limit, concurrency limit and a hardened container.
 
 ## How a question is handled
