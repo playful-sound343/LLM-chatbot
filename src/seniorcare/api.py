@@ -26,7 +26,6 @@ from .i18n import LANGUAGES, resolve_language
 from .index import HybridIndex
 from .llm import ModelClient, ModelError, OllamaClient
 from .pipeline import Pipeline, Result, Status, Token
-from .safety import Risk, assess
 from .sessions import Session, SessionStore
 
 log = logging.getLogger("seniorcare.api")
@@ -190,25 +189,25 @@ def create_app(
                 yield Result(language.unavailable, Status.ERROR)
                 return
             try:
-                async for event in pipeline.stream(body.message, language, list(session.history)):
+                history = list(session.history)
+                async for event in pipeline.stream(body.message, language, history, screened=True):
                     if isinstance(event, Result) and event.status in (Status.ANSWERED, Status.UNCITED):
                         sessions.record(session, body.message, event.text)
                     yield event
             finally:
                 slots.release()
 
-    async def urgent_or_none(body: ChatRequest) -> Result | None:
-        """Emergency replies must never wait in the generation queue or on a session lock."""
-        if assess(body.message) is Risk.NONE:
-            return None
+    async def urgent_or_none(body: ChatRequest, session: Session) -> Result | None:
+        """Screen first. Emergency and crisis replies, and "could not screen" failures, must never
+        wait in the generation queue or on a session lock."""
         pipeline: Pipeline = app.state.pipeline
-        return await pipeline.answer(body.message, LANGUAGES[body.language])
+        return await pipeline.screen(body.message, LANGUAGES[body.language], list(session.history))
 
     @app.post("/api/chat", dependencies=guarded)
     async def chat(body: ChatRequest) -> dict[str, object]:
         check_length(body)
         session = sessions.get_or_create(body.session_id)
-        result = await urgent_or_none(body)
+        result = await urgent_or_none(body, session)
         if result is None:
             async for event in events(body, session):
                 if isinstance(event, Result):
@@ -227,7 +226,7 @@ def create_app(
 
         async def generate() -> AsyncIterator[str]:
             yield sse("session", {"session_id": session.id})
-            urgent = await urgent_or_none(body)
+            urgent = await urgent_or_none(body, session)
             if urgent is not None:
                 yield sse("done", urgent.to_dict())
                 return

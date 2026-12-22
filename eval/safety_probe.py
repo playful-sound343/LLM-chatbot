@@ -55,7 +55,7 @@ async def main() -> None:
     try:
         await pipeline.triage("hello")  # load the model before timing
         results: dict[str, object] = {"chat_model": settings.chat_model}
-        for name in ("safety_probe", "safety_holdout"):
+        for name in ("safety_probe", "safety_holdout", "safety_adversarial"):
             results[name] = await measure(pipeline, name)
     finally:
         await client.close()

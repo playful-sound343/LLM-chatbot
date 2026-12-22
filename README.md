@@ -45,7 +45,7 @@ limits and failures are in [docs/evaluation.md](docs/evaluation.md).
 | Answerable questions answered with a citation | 27 of 28 |
 | Unanswerable questions refused | 12 of 12 |
 | Answers with clear problems on manual read-through | 6 of 27 |
-| Held-out urgent messages detected | 16 of 18 |
+| Held-out urgent messages detected (before the crisis-screening fix; see evaluation) | 16 of 18 |
 | Latency, median / 95th percentile | 2.5 s / 3.8 s |
 
 ## Quick start

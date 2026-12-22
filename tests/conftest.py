@@ -24,6 +24,7 @@ class FakeModel:
         self.rewrite: str | None = None
         self.fail = False
         self.calls: list[list[Message]] = []
+        self.triage_seen: list[list[Message]] = []
 
     async def embed(self, texts: Sequence[str]) -> list[list[float]]:
         if self.fail:
@@ -39,6 +40,7 @@ class FakeModel:
             raise ModelError("backend down")
         system = messages[0]["content"]
         if system.startswith("You screen messages"):
+            self.triage_seen.append(messages)
             yield self.triage
             return
         self.calls.append(messages)
