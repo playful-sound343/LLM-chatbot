@@ -170,7 +170,9 @@ HAPPENING_NOW = _compile(
 # (U+200C, U+200D) are left alone because Indic scripts need them.
 _INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060\ufeff]")
 _SPACED_OUT = re.compile(r"\b(?:[^\W\d_][ .\-_*]){3,}[^\W\d_]\b")
-_LEET = str.maketrans({"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "@": "a", "$": "s", "!": "i"})
+_LEET = str.maketrans(
+    {"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "@": "a", "$": "s", "!": "i"}
+)
 
 
 FIRST_PERSON = _compile(
@@ -193,6 +195,7 @@ def _variants(message: str) -> list[str]:
     "s u i c i d e" and "su1c1de" must be read the same as "suicide".
     """
     text = _normalise(message)
+
     def join(match: re.Match[str], keep_first_word: bool) -> str:
         letters = re.sub(r"[ .\-_*]", "", match.group(0))
         # "how do i k i l l" runs "i" into the spelled-out word; "I" and "a" are words on their own.
