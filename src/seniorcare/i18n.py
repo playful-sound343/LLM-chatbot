@@ -22,8 +22,13 @@ class Language:
     crisis: str
 
 
+# Shown with every failure message: when the screening or the model cannot run, a person in
+# danger must still see where to call. Numbers need no translation.
+HELPLINES = "112 (emergency) · 14416 (Tele-MANAS)"
+
+
 def _lang(code: str, name: str, no_answer: str, unavailable: str, emergency: str, crisis: str) -> Language:
-    return Language(code, name, no_answer, unavailable, emergency, crisis)
+    return Language(code, name, no_answer, f"{unavailable}\n{HELPLINES}", emergency, crisis)
 
 
 LANGUAGES: dict[str, Language] = {

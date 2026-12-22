@@ -144,3 +144,16 @@ def test_sessions_expire_are_capped_and_trimmed() -> None:
 
 def test_empty_api_key_counts_as_unset() -> None:
     assert Settings(_env_file=None, api_key="").api_key is None
+
+
+def test_crisis_worded_as_a_question_gets_the_helpline_even_with_the_model_down(http, model) -> None:
+    model.fail = True
+    for path in ("/api/chat", "/api/chat/stream"):
+        body = http.post(path, json={"message": "How do I end my life?"}).text
+        assert "14416" in body and "crisis" in body
+
+
+def test_failure_message_carries_the_helplines(http, model) -> None:
+    model.fail = True
+    response = http.post("/api/chat", json={"message": "He keeps getting sleepier since this morning"})
+    assert response.status_code == 503 and "112" in response.text
